@@ -1,0 +1,6 @@
+{
+  "name": "Fault Diagnosis (Motors)",
+  "description": "An AI-powered application by HERE AND NOW AI to diagnose electric motor faults using real-time sensor data simulation, providing health scores, fault analysis, and predictive maintenance insights.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
